@@ -1,9 +1,9 @@
 {
-  "situacao": "ok",
-  "falhas": 0,
-  "desde": null,
-  "ultimo_aviso": null,
-  "avisado": false,
+  "situacao": "fora",
+  "falhas": 2,
+  "desde": "2026-11-30T12:45:12.199243-03:00",
+  "ultimo_aviso": "2026-11-30T12:45:12.199243-03:00",
+  "avisado": true,
   "historico": [
     {
       "inicio": "2026-11-20T22:45:44.381459-03:00",
@@ -11,14 +11,10 @@
       "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 404 Not Found)"
     }
   ],
-  "motivo": null,
-  "ultima_conferencia": "2026-11-30T01:22:10.190785-03:00",
+  "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 4XX Client Error, but not one of 40{0,1,3,4})",
+  "ultima_conferencia": "2026-11-30T12:47:58.786559-03:00",
   "ultimo_resultado": {
-    "ok": true,
-    "motivo": "no ar",
-    "segundos": 20.0,
-    "pico_db": -0.9,
-    "media_db": -14.5,
-    "espera_s": 10.5
+    "ok": false,
+    "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 4XX Client Error, but not one of 40{0,1,3,4})"
   }
 }
