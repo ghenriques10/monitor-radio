@@ -22,13 +22,13 @@
     }
   ],
   "motivo": null,
-  "ultima_conferencia": "2026-12-18T05:28:04.374250-03:00",
+  "ultima_conferencia": "2026-12-18T12:14:21.886193-03:00",
   "ultimo_resultado": {
     "ok": true,
     "motivo": "no ar",
     "segundos": 20.0,
-    "pico_db": -1.6,
-    "media_db": -13.3,
-    "espera_s": 10.1
+    "pico_db": -0.7,
+    "media_db": -13.0,
+    "espera_s": 10.6
   }
 }
