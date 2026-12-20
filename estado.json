@@ -1,8 +1,8 @@
 {
   "situacao": "fora",
-  "falhas": 2,
+  "falhas": 4,
   "desde": "2026-12-20T15:41:56.862800-03:00",
-  "ultimo_aviso": "2026-12-20T15:41:56.862800-03:00",
+  "ultimo_aviso": "2026-12-20T18:56:50.240578-03:00",
   "avisado": true,
   "historico": [
     {
@@ -22,7 +22,7 @@
     }
   ],
   "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 404 Not Found)",
-  "ultima_conferencia": "2026-12-20T15:44:43.504778-03:00",
+  "ultima_conferencia": "2026-12-20T18:59:36.470656-03:00",
   "ultimo_resultado": {
     "ok": false,
     "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 404 Not Found)"
