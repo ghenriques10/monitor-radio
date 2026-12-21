@@ -1,9 +1,9 @@
 {
-  "situacao": "fora",
-  "falhas": 4,
-  "desde": "2026-12-20T15:41:56.862800-03:00",
-  "ultimo_aviso": "2026-12-20T18:56:50.240578-03:00",
-  "avisado": true,
+  "situacao": "ok",
+  "falhas": 0,
+  "desde": null,
+  "ultimo_aviso": null,
+  "avisado": false,
   "historico": [
     {
       "inicio": "2026-11-20T22:45:44.381459-03:00",
@@ -19,12 +19,21 @@
       "inicio": "2026-12-01T23:17:43.781455-03:00",
       "fim": "2026-12-02T21:34:18.964553-03:00",
       "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 404 Not Found)"
+    },
+    {
+      "inicio": "2026-12-20T15:41:56.862800-03:00",
+      "fim": "2026-12-20T21:55:41.647332-03:00",
+      "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 404 Not Found)"
     }
   ],
-  "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 404 Not Found)",
-  "ultima_conferencia": "2026-12-20T18:59:36.470656-03:00",
+  "motivo": null,
+  "ultima_conferencia": "2026-12-20T21:55:41.647332-03:00",
   "ultimo_resultado": {
-    "ok": false,
-    "motivo": "não consegui conectar no streaming (Error opening input files: Server returned 404 Not Found)"
+    "ok": true,
+    "motivo": "no ar",
+    "segundos": 20.0,
+    "pico_db": -0.6,
+    "media_db": -14.1,
+    "espera_s": 10.4
   }
 }
